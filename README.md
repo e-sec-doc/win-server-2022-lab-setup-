@@ -48,3 +48,10 @@ Build two Windows Server 2022 VMs:
 - If 64-bit options are missing, enable Intel VT-x in BIOS/UEFI.
 - Networking: NAT is simplest for internet; use Bridged only if you need the VM reachable on your LAN.
 - If performance is slow, consider increasing the GUI VM to 8 GB RAM and/or 4 vCPU.
+
+- ## 7) Optional: Hyper-V parity (for Microsoft IAM environments)
+This same lab can be reproduced in Hyper-V.
+- VM type: Generation 2
+- Memory/vCPU/disk: same targets as above
+- Network: Default Switch (or an External vSwitch if needed)
+- Attach ISO + set boot order, then install GUI vs Core as above
